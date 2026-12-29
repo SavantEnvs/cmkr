@@ -1,0 +1,9 @@
+project: savantenvs/cmkr
+target: fuzz_generate_cmake
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_generate_cmake/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_generate_cmake
+    libfuzzer: true
+    timeout: 10
